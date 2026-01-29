@@ -1,0 +1,53 @@
+{
+    "input": {
+        "annualRevenue": "Less than $300M",
+        "businessEmail": "Test@iqunati.com",
+        "fullName": "test",
+        "phoneNumber": 9999999999,
+        "businessName": "test",
+        "zipCode": 90001
+    },
+    "expected": {
+        "contactUsSuccess": "Thank you for submitting the form",
+        "privacyCenterUrl": "https://www.americanexpress.com/us/privacy-center/index.html",
+        "contactUsPopupHeading": "GET MORE OUT OF YOUR SPENDING. CONTACT US TODAY!",
+        "increaseEfficiencyLearnMoreUrl" : "gl-marketing/outcome-increase-efficiency",
+        "seeProductsUrl": "gl-marketing/amex-digital-products",
+        "cashFlowLearnMoreUrl": "gl-marketing/outcome-optimize-cash-flow",
+        "securityControlLearnMoreUrl": "gl-marketing/outcome-gain-security-control",
+        "accessToCapitalLearnMoreUrl": "gl-marketing/outcome-expand-access-to-capital",
+        "costSavingsLearnMoreUrl": "gl-marketing/outcome-maximize-cost-savings",
+        "insightArticleUrl_1": "https://www.americanexpress.com/en-us/business/trends-and-insights/articles/how-big-businesses-can-navigate-inflation",
+        "insightArticleUrl_2": "https://www.americanexpress.com/en-us/business/trends-and-insights/articles/supply-chain-innovations-for-2023-top-strategies-and-technology",
+        "insightArticleUrl_3": "https://www.americanexpress.com/en-us/business/trends-and-insights/articles/diversity,-equity-and-inclusion-initiatives-that-can-boost-employee-performance",
+        "insightReadMore": "gl-marketing/amex-digital-insights",
+        "outcomesSubMenuList": ["Optimize Cash Flow", "Increase Efficiency", "Gain Security & Control", "Expand Access to Capital", "Maximize Cost Savings"],
+        "outcomesSubMenuUrls": [
+            "/gl-marketing/outcome-optimize-cash-flow/",
+            "/gl-marketing/outcome-increase-efficiency/",
+            "/gl-marketing/outcome-gain-security-control/",
+            "/gl-marketing/outcome-expand-access-to-capital/",
+            "/gl-marketing/outcome-maximize-cost-savings/"
+        ],
+        "paymentSolutionsSubMenuList": ["Corporate Cards", "Employee Spending", "Partner Solutions", "Vendor Payments", "All Products"],
+        "paymentSolutionsSubMenuUrls": [
+            "/gl-marketing/corporate-cards/",
+            "/gl-marketing/employee-spending/",
+            "/gl-marketing/partner-solutions/",
+            "/gl-marketing/vendor-payments/",
+            "/gl-marketing/amex-digital-products/"
+        ],
+        "travelRewardsSubMenuList": ["Travel Benefits", "Travel Support", "Meet your GCM"],
+        "travelRewardsSubMenuUrls": [
+            "/gl-marketing-extended-stay/",
+            "/gl-marketing-going-distance/",
+            "/gl-marketing-meet-your-gcm/"
+        ],
+        "insightMenuUrl": "gl-marketing/amex-digital-insights/",
+        "americanExpressHeading": "AMERICAN EXPRESS® CORPORATE CARDS",
+        "buyerInitiatedPaymentsHeading": "BUYER INITIATED",
+        "optimizeCashFlowSeeProductsUrl": "gl-marketing/amex-digital-products/",
+        "increaseEfficiencyProdAndBenefitsList": ["CORPORATE CARDS", "BUSINESS TRAVEL ACCOUNT", "BUYER INITIATED", "AP AUTOMATION", "VIRTUAL PAYMENTS", "CORPORATE PURCHASING CARD"],
+        "seeProductsHref": "/gl-marketing/amex-digital-products/"
+    }
+}

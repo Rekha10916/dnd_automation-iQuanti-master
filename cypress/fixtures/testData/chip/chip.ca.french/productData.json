@@ -1,0 +1,18 @@
+{
+  "errMsgAge": "Veuillez choisir une valeur ",
+  "ageUnder55": "Moins de 55",
+  "age55to74": "Entre 55 et 74",
+  "age75plus": "75 ans et plus",
+  "homeValueLessThan250k": "Moins de 250",
+  "homeValue200to300k": "Entre 250",
+  "homeValueAbove300k": "Plus de 300",
+  "purposeSteadyStream": "Je veux un flux de revenu continu pour payer mes achats de tous les jours et mes factures mensuelles.",
+  "purposeLumpSum": "Je veux une somme forfaitaire pour faire un gros achat ou un gros remboursement",
+  "purposeAccessLumpSum": "Je veux recevoir un montant forfaitaire et le rembourser en 3",
+  "purposeMaximize": "Je veux maximiser le montant",
+  "prodChipMax": "chip-max",
+  "prodChipOpen": "open",
+  "prodReverseMortgage": "chip_2",
+  "prodIncomeAdv": "advantage_2",
+  "postal": "M1B"
+}

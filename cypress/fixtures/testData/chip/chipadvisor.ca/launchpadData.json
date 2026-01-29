@@ -1,0 +1,13 @@
+{
+  "successMsg": "Welcome to the Partner LaunchPad!",
+  "successURL": "https://go.chipadvisor.ca/launchpad-resources",
+  "errMsgMissingField": "This field is required",
+  "errMsgCaptcha": "Invalid CAPTCHA",
+  "firstName": "Test",
+  "lastName": "Automation",
+  "email": "alerttest@iquanti.com",
+  "phone": "9876543212",
+  "postal": "A1A1A1",
+  "company": "test",
+  "website": "test"
+}

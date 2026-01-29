@@ -1,0 +1,11 @@
+{
+  "errMsgProf": "This field is required",
+  "errMsgEmail": "Please enter a valid email",
+  "email": "alerttest@iquanti.com",
+  "selectProfessionMB": "Mortgage Broker",
+  "successMsg": "Stay informed! Thank you for subscribing.",
+  "search": "Mortgage",
+  "invalidSearchKeyword": "1234ABC",
+  "SearchChip": "Chip",
+  "resultMsg": "Below are the search results for:\n Mortgage "
+}

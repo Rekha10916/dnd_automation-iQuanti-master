@@ -1,0 +1,21 @@
+{
+  "postalA1A1A1": "A1A1A1",
+  "postalM1B1B1": "M1B1B1",
+  "postalN0p0A1": "N0P0A1",
+  "postalIncorrect": "AA1A1A",
+  "postalInvalid":"T1T1T1",
+  "errMsgCommon": "Please choose any one field.",
+  "selectCategoryBroker": "Mortgage Broker",
+  "selectCategoryWealth": "Wealth Advisor",
+  "selectCategoryBank": "Bank Professional",
+  "errMsgname": "Please enter a valid name",
+  "errMsgPhoneNumber": "Please enter a valid phone number",
+  "errMsgEmailAddress": "Please enter a valid email",
+  "errMsgProfessional": "This field is required",
+  "errMsgPostalCode": "Please enter a postal code",
+  "fullName": "iQuanti",
+  "phoneNumber": "9876543212",
+  "email": "alerttest@iquanti.com",
+  "thankyouMsgExpert": "Thank you for submitting. ",
+  "thankYouMsgStay": "Stay informed! Thank you for subscribing."
+}

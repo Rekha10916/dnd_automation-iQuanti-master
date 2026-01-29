@@ -1,0 +1,9 @@
+{
+  "quizUrl": "/financial-wellbeing-scale/quiz/",
+  "errMsgBlankField": "This field is required.",
+  "errMsgEmail": "Email required",
+  "email": "alerttest@iquanti.com",
+  "resultExcellent": "EXCELLENT",
+  "resultGood": "GOOD",
+  "resultFair": "FAIR"
+}

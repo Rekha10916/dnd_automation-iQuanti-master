@@ -1,0 +1,16 @@
+{
+  "errMsgEventCode": "Veuillez entrer un code d’événement valide",
+  "errMsgFirstName": "Veuillez entrer un prénom valide",
+  "errMsgLastName": "Veuillez entrer un nom de famille valide",
+  "errMsgEmail": "Veuillez entrer un Courriel valide",
+  "errMsgPostal": "Entrez votre Code postal de l’entreprise",
+  "eventCode": "1234",
+  "firstName": "Test",
+  "lastName": "Test",
+  "company": "iQuanti",
+  "email": "alerttest@iquanti.com",
+  "phone": "9876543210",
+  "ext": "110",
+  "postal": "A1A1A1"
+
+}

@@ -1,0 +1,10 @@
+{
+
+  "selectCategoryBroker": "Mortgage Broker",
+  "selectCategoryWealth": "Wealth Advisor",
+  "selectCategoryBank": "Bank Professional",
+  "errMsgEmailAddress": "Please enter a valid email",
+  "errMsgProfessional": "This field is required",
+  "email": "alerttest@iquanti.com",
+  "thankYouMsgStay": "Stay informed! Thank you for subscribing."
+}

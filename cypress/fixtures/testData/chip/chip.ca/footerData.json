@@ -1,0 +1,9 @@
+{
+  "errMsgFirstName": "Please enter First Name.",
+  "errMsgLastName": "Please enter Last Name.",
+  "errMsgEmail": "Please enter Email Address.",
+  "firstName": "Test",
+  "lastName": "Test",
+  "email": "alerttest@iquanti.com",
+  "successMsg": "Thank You!"
+}

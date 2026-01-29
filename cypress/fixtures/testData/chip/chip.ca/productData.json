@@ -1,0 +1,20 @@
+{
+  "errMsgAge": "Please select a value ",
+  "ageUnder55": "Under 55",
+  "age55to74": "55-74",
+  "age75plus": "75+",
+  "homeValueLessThan250k": "Less than $250K",
+  "homeValue200to300k": "$200K - $300K",
+  "homeValueAbove300k": "Above $300K",
+  "purposeSteadyStream": "I want a steady stream of income to pay for everyday purchases and monthly bills",
+  "purposeLumpSum": "I want a lump sum of money to make a large purchase or repayment (for instance, renovations or repairs, debt consolidation, property purchases and so on)",
+  "purposeAccessLumpSum": "I want to access a lump sum of money and repay within 3 years",
+  "purposeMaximize": "I want to maximize the amount of money I can get now and I’m willing to pay a premium for it",
+  "errMsgAgeUnder55": "Sorry, our products are only available for people aged 55+",
+  "errMsgHomeValueUnder250k": "Sorry, you may not qualify.",
+  "prodChipMax": "chip-max",
+  "prodChipOpen": "chip-open",
+  "prodReverseMortgage": "CHIP-RM",
+  "prodIncomeAdv": "income-Advantage",
+  "postal": "M1B"
+}

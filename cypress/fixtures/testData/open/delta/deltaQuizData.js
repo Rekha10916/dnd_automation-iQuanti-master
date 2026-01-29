@@ -1,0 +1,66 @@
+export class QuizData {
+    constructor () {
+        this.elements = {
+            quizCombinationsPersonal: [
+                ['Personal', '1-2x per year', 'Basic Economy / Main Cabin', 'No way', 'Personal blue card'],
+                ['Personal', '1-2x per year', 'Basic Economy / Main Cabin', 'Maybe, if benefits are clear', 'Personal Gold Card'],
+                ['Personal', '1-2x per year', 'Basic Economy / Main Cabin', 'My priority is premium travel', 'Personal Gold Card'],
+                ['Personal', '1-2x per year', 'Delta Comfort+', 'No way', 'Personal blue card'],
+                ['Personal', '1-2x per year', 'Delta Comfort+', 'Maybe, if benefits are clear', 'Personal Gold Card'],
+                ['Personal', '1-2x per year', 'Delta Comfort+', 'My priority is premium travel', 'Personal Gold Card'],
+                ['Personal', '1-2x per year', 'First Class', 'No way', 'Personal blue card'],
+                ['Personal', '1-2x per year', 'First Class', 'Maybe, if benefits are clear', 'Personal Gold Card'],
+                ['Personal', '1-2x per year', 'First Class', 'My priority is premium travel', 'Personal Platinum Card'],
+                ['Personal', '3-5x per year', 'Basic Economy / Main Cabin', 'No way', 'Personal blue card'],
+                ['Personal', '3-5x per year', 'Basic Economy / Main Cabin', 'Maybe, if benefits are clear', 'Personal Gold Card'],
+                ['Personal', '3-5x per year', 'Basic Economy / Main Cabin', 'My priority is premium travel', 'Personal Platinum Card'],
+                ['Personal', '3-5x per year', 'Delta Comfort+', 'No way', 'Personal blue card'],
+                ['Personal', '3-5x per year', 'Delta Comfort+', 'Maybe, if benefits are clear', 'Personal Gold Card'],
+                ['Personal', '3-5x per year', 'Delta Comfort+', 'My priority is premium travel', 'Personal Platinum Card'],
+                ['Personal', '3-5x per year', 'First Class', 'No way', 'Personal blue card'],
+                ['Personal', '3-5x per year', 'First Class', 'Maybe, if benefits are clear', 'Personal Platinum Card'],
+                ['Personal', '3-5x per year', 'First Class', 'My priority is premium travel', 'Personal Reserve Card'],
+                ['Personal', '6+x per year', 'Basic Economy / Main Cabin', 'No way', 'Personal blue card'],
+                ['Personal', '6+x per year', 'Basic Economy / Main Cabin', 'Maybe, if benefits are clear', 'Personal Platinum Card'],
+                ['Personal', '6+x per year', 'Basic Economy / Main Cabin', 'My priority is premium travel', 'Personal Platinum Card'],
+                ['Personal', '6+x per year', 'Delta Comfort+', 'No way', 'Personal blue card'],
+                ['Personal', '6+x per year', 'Delta Comfort+', 'Maybe, if benefits are clear', 'Personal Platinum Card'],
+                ['Personal', '6+x per year', 'Delta Comfort+', 'My priority is premium travel', 'Personal Reserve Card'],
+                ['Personal', '6+x per year', 'First Class', 'No way', 'Personal blue card'],
+                ['Personal', '6+x per year', 'First Class', 'Maybe, if benefits are clear', 'Personal Platinum Card'],
+                ['Personal', '6+x per year', 'First Class', 'My priority is premium travel', 'Personal Reserve Card']
+            ],
+            quizCombinationsBusiness: [
+                ['Business', 'Under $50K', '1-2x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', 'Under $50K', '1-2x per year', 'Yes, Status is important to me', 'Business Platinum Card'],
+                ['Business', 'Under $50K', '1-2x per year', "I'm already a Medallion", 'Business Platinum Card'],
+                ['Business', 'Under $50K', '3-5x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', 'Under $50K', '3-5x per year', 'Yes, Status is important to me', 'Business Platinum Card'],
+                ['Business', 'Under $50K', '3-5x per year', "I'm already a Medallion", 'Business Platinum Card'],
+                ['Business', 'Under $50K', '6+x per year', 'Not right now', 'Business Platinum Card'],
+                ['Business', 'Under $50K', '6+x per year', 'Yes, Status is important to me', 'Business Reserve Card'],
+                ['Business', 'Under $50K', '6+x per year', "I'm already a Medallion", 'Business Reserve Card'],
+                ['Business', '$50-$100K', '1-2x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', '$50-$100K', '1-2x per year', 'Yes, Status is important to me', 'Business Gold Card'],
+                ['Business', '$50-$100K', '1-2x per year', "I'm already a Medallion", 'Business Platinum Card'],
+                ['Business', '$50-$100K', '3-5x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', '$50-$100K', '3-5x per year', 'Yes, Status is important to me', 'Business Platinum Card'],
+                ['Business', '$50-$100K', '3-5x per year', "I'm already a Medallion", 'Business Platinum Card'],
+                ['Business', '$50-$100K', '6+x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', '$50-$100K', '6+x per year', 'Yes, Status is important to me', 'Business Platinum Card'],
+                ['Business', '$50-$100K', '6+x per year', "I'm already a Medallion", 'Business Reserve Card'],
+                ['Business', 'Over $100K', '1-2x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', 'Over $100K', '1-2x per year', 'Yes, Status is important to me', 'Business Platinum Card'],
+                ['Business', 'Over $100K', '1-2x per year', "I'm already a Medallion", 'Business Platinum Card'],
+                ['Business', 'Over $100K', '3-5x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', 'Over $100K', '3-5x per year', 'Yes, Status is important to me', 'Business Platinum Card'],
+                ['Business', 'Over $100K', '3-5x per year', "I'm already a Medallion", 'Business Reserve Card'],
+                ['Business', 'Over $100K', '6+x per year', 'Not right now', 'Business Gold Card'],
+                ['Business', 'Over $100K', '6+x per year', 'Yes, Status is important to me', 'Business Platinum Card'],
+                ['Business', 'Over $100K', '6+x per year', "I'm already a Medallion", 'Business Reserve Card'],
+            ]
+        }
+    }
+}
+
+export const quizData = new QuizData()

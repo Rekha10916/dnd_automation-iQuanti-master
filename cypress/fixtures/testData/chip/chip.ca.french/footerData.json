@@ -1,0 +1,10 @@
+{
+  "errMsgFirstName": "Veuillez saisir votre prénom.",
+  "errMsgLastName": "Veuillez entrer le nom de famille.",
+  "errMsgEmail": "Veuillez saisir l'adresse e-mail.",
+  "firstName": "Test",
+  "lastName": "Test",
+  "email": "alerttest@iquanti.com",
+  "successMsg": "Thank You!",
+  "successMsgFrench": "Merci !"
+}

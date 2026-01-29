@@ -1,0 +1,16 @@
+{
+  "errMsgEventCode": "Please enter a valid event code",
+  "errMsgFirstName": "Please enter a first name",
+  "errMsgLastName": "Please enter a last name",
+  "errMsgEmail": "Please enter a valid email address",
+  "errMsgPostal": "Enter a valid postal code",
+  "eventCode": "1234",
+  "firstName": "Test",
+  "lastName": "Test",
+  "company": "iQuanti",
+  "email": "alerttest@iquanti.com",
+  "phone": "9876543210",
+  "ext": "110",
+  "postal": "A1A1A1",
+  "successMsg": "Thank you for your information! The form will reload in a couple seconds."
+}

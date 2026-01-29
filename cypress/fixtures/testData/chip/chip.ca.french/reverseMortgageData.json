@@ -1,0 +1,23 @@
+{
+  "errMsgAge1": "Requis",
+  "errMsgGender1": "Requis",
+  "errMsgPostal": "Format: A1A1A1",
+  "errMsgHomeType": "Veuillez choisir un type de résidence",
+  "errMsgEstimatedHomeValue": "Veuillez entrer une valeur pour la propriété",
+  "errMsgMinHomeValue": "La valeur doit être d’au moins 250 000 $",
+  "age55": "55",
+  "genderMale": "Male",
+  "postalA1A1A1": "A1A1A1",
+  "postalInvalid": "AA1AA1",
+  "homeTypeLinkHome": "A3 - Link Home",
+  "cityStJohns": "St. John's",
+  "homeValue200k": "200000",
+  "homeValue250k": "250000",
+  "salutation": "M.",
+  "firstName": "Test",
+  "lastName": "Test",
+  "telephone": "9876543212",
+  "email": "alerttest@iquanti.com",
+  "successMsg": "Thank you!",
+  "successMsgFrench": "Merci!"
+}

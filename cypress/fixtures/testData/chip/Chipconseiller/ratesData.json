@@ -1,0 +1,14 @@
+{
+  "postalA1A1A1": "A1A1A1",
+  "postalM1B1B1": "M1B1B1",
+  "postalN0p0A1": "N0P0A1",
+  "postalIncorrect": "AA1A1A",
+  "postalInvalid":"T1T1T1",
+  "selectCategoryBroker": "Courtier en prêts hypothécaires",
+  "selectCategoryWealth": "Conseiller en gestion de patrimoine",
+  "selectCategoryBank": "Professionnel des services bancaires",
+  "errMsgEmailAddress": "Veuillez entrer un Courriel valide",
+  "errMsgProfessional": "Ce champ est requis",
+  "email": "alerttest@iquanti.com",
+  "thankYouMsgStay": "Restez informé! Nous vous remercions de votre inscription!"
+}
